@@ -1,0 +1,3 @@
+- insert:
+    - id: dingtalk-monitor
+      name: dsh-dingtalk-monitor

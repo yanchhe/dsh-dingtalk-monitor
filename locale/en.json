@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DingTalk monitor",
+    "description": "Shows below the message composer whether the DingTalk direct-message and group @mention listeners are running, with one switch to turn both off or back on. A fresh install starts off; turning it on starts both local listeners using the signed-in dws (DingTalk Workspace CLI), and incoming message bodies are appended to local files under the data directory (default ~/.dsh/dingtalk-monitor). Turning it off stops the listeners without deleting existing files."
+  }
+}
